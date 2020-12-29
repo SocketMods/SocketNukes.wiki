@@ -45,7 +45,9 @@ What are the *expanded core* features?
 >   - Radar Gun
 >     - A handheld tool that when right click copies the coords of the block your looking at into memory
 >     - When right clicked on a *Launcher Control Panel* copies the coords from memory into the panel
+
 // TODO: v Redesign this - ICBM was based on a set of 255 Frequencies for *Security Gameplay* (find correct terminology), this might be straying to far from our core tenant
+
 >   - Laser Designator
 >     - A handheld tool that when right click sends a set of coordinates to a frequency
 >     - Can trigger multiple launchers on the same frequency. The missiles should not collide
@@ -56,7 +58,9 @@ What are the *expanded core* features?
 >     - Can emit a redstone signal when a missile is within a certain range.  
 >   - Signal Disruptor
 >     - Prevents a Player from showing on a Radar Station when inside their inventory
+
 // TODO: ^ Redesign this
+
 >   - Tracker
 >     - Acts as a compass to an entity. Set via left click
 
