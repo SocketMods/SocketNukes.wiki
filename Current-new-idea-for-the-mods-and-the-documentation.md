@@ -19,3 +19,5 @@ Picture Portal 2 Turret production for a rough idea of how we Produce parts [Vis
 * assembly
  * "box" format assembly machines (warheads, etc)
  * "tube" format (missiles, etc)
+
+[Tier1 Maschines](https://github.com/SocketMods/SocketNukes/wiki/Tier-1-Machines)
