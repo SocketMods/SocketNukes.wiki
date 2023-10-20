@@ -2,6 +2,7 @@
 Multi Tier Machines
 "Bots Build Bots"
 Picture Portal 2 Turret production for a rough idea of how we Produce parts [Visual aid](https://www.youtube.com/watch?v=PZVq3zn-dIk)
+No extra mods needed for power and such but can be used
 
 ## Machines 
 * transport
